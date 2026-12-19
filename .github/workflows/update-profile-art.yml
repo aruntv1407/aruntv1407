@@ -10,6 +10,10 @@ on:
       - "scripts/**"
       - ".github/workflows/update-profile-art.yml"
 
+concurrency:
+  group: profile-heatmap
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
