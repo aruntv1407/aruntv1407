@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430" role="img" aria-label="Developer information card for Arun T V">
+<rect width="720" height="430" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<rect width="720" height="48" rx="18" fill="#161b22"/><path d="M0 30v18h720V30" fill="#161b22"/>
+<circle cx="28" cy="24" r="6" fill="#ff5f56"/><circle cx="50" cy="24" r="6" fill="#ffbd2e"/><circle cx="72" cy="24" r="6" fill="#27c93f"/>
+<text x="100" y="30" fill="#8b949e" font-family="monospace" font-size="16">arun@github: ~</text>
+<style>.k{fill:#58a6ff;font-family:monospace;font-size:18px;font-weight:bold}.v{fill:#c9d1d9;font-family:monospace;font-size:18px}.muted{fill:#8b949e;font-family:monospace;font-size:15px}.line{opacity:0;animation:show .5s ease-out forwards}@keyframes show{to{opacity:1}}</style>
+<g class="line" style="animation-delay:.2s"><text x="34" y="95" class="k">$ whoami</text><text x="34" y="128" class="v">Arun T V</text><text x="34" y="153" class="muted">Computer Science Engineering Student</text></g>
+<g class="line" style="animation-delay:.7s"><text x="34" y="205" class="k">$ focus</text><text x="34" y="238" class="v">Web Development · Frontend Design</text><text x="34" y="265" class="v">Building projects and learning by doing</text></g>
+<g class="line" style="animation-delay:1.2s"><text x="34" y="315" class="k">$ stack</text><text x="34" y="348" class="v">HTML · CSS · JavaScript · React</text><text x="34" y="375" class="v">Git · GitHub · VS Code</text></g>
+<g class="line" style="animation-delay:1.7s"><text x="34" y="410" class="muted">Status: learning, building, improving_</text></g>
+</svg>
