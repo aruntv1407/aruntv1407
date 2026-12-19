@@ -38,7 +38,7 @@ def main() -> None:
     for i, color in enumerate(COLORS):
         parts.append(f'<rect x="{LEFT + 36 + i * 18}" y="{legend_y - 10}" width="12" height="12" rx="3" fill="{color}"/>')
     parts.append(f'<text x="{LEFT + 36 + 5 * 18 + 4}" y="{legend_y}">More</text></svg>')
-    OUT.write_text("\\n".join(parts) + "\\n", encoding="utf-8")
+    OUT.write_text("\n".join(parts) + "\n", encoding="utf-8")
     print(f"Rendered {weeks} weeks.")
 
 if __name__ == "__main__":
