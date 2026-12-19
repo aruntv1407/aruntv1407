@@ -28,7 +28,7 @@ def main() -> None:
         raise RuntimeError("No contribution days found; check GitHub's public calendar markup.")
     days.sort(key=lambda item: item["date"])
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps({"username": USERNAME, "updated": date.today().isoformat(), "days": days}, indent=2) + "\\n", encoding="utf-8")
+    OUT.write_text(json.dumps({"username": USERNAME, "updated": date.today().isoformat(), "days": days}, indent=2) + "\n", encoding="utf-8")
     print(f"Saved {len(days)} contribution days.")
 
 if __name__ == "__main__":
