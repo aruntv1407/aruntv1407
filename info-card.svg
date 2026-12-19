@@ -1,11 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430" role="img" aria-label="Developer information card for Arun T V">
-<rect width="720" height="430" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="800" viewBox="0 0 720 800" role="img" aria-label="Neofetch-style developer information card for Arun T V">
+<rect width="720" height="800" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
 <rect width="720" height="48" rx="18" fill="#161b22"/><path d="M0 30v18h720V30" fill="#161b22"/>
 <circle cx="28" cy="24" r="6" fill="#ff5f56"/><circle cx="50" cy="24" r="6" fill="#ffbd2e"/><circle cx="72" cy="24" r="6" fill="#27c93f"/>
 <text x="100" y="30" fill="#8b949e" font-family="monospace" font-size="16">arun@github: ~</text>
-<style>.k{fill:#58a6ff;font-family:monospace;font-size:18px;font-weight:bold}.v{fill:#c9d1d9;font-family:monospace;font-size:18px}.muted{fill:#8b949e;font-family:monospace;font-size:15px}.line{opacity:0;animation:show .5s ease-out forwards}@keyframes show{to{opacity:1}}</style>
-<g class="line" style="animation-delay:.2s"><text x="34" y="95" class="k">$ whoami</text><text x="34" y="128" class="v">Arun T V</text><text x="34" y="153" class="muted">Computer Science Engineering Student</text></g>
-<g class="line" style="animation-delay:.7s"><text x="34" y="205" class="k">$ focus</text><text x="34" y="238" class="v">Web Development · Frontend Design</text><text x="34" y="265" class="v">Building projects and learning by doing</text></g>
-<g class="line" style="animation-delay:1.2s"><text x="34" y="315" class="k">$ stack</text><text x="34" y="348" class="v">HTML · CSS · JavaScript · React</text><text x="34" y="375" class="v">Git · GitHub · VS Code</text></g>
-<g class="line" style="animation-delay:1.7s"><text x="34" y="410" class="muted">Status: learning, building, improving_</text></g>
+<style>
+.k{fill:#58a6ff;font-family:monospace;font-size:18px;font-weight:bold}
+.v{fill:#c9d1d9;font-family:monospace;font-size:17px}
+.muted{fill:#8b949e;font-family:monospace;font-size:15px}
+.line{opacity:0;animation:show .55s ease-out forwards}
+@keyframes show{to{opacity:1}}
+</style>
+<g class="line" style="animation-delay:.2s">
+<text x="34" y="100" class="k">$ whoami</text>
+<text x="34" y="135" class="v">Arun T V</text>
+<text x="34" y="163" class="muted">Computer Science Engineering Student</text>
+</g>
+<g class="line" style="animation-delay:.65s">
+<text x="34" y="235" class="k">$ now</text>
+<text x="34" y="270" class="v">Building web experiences and practical projects</text>
+<text x="34" y="298" class="muted">Focused on frontend development and responsive UI</text>
+</g>
+<g class="line" style="animation-delay:1.1s">
+<text x="34" y="370" class="k">$ learning</text>
+<text x="34" y="405" class="v">HTML · CSS · JavaScript · React</text>
+<text x="34" y="433" class="muted">Exploring better workflows and clean code</text>
+</g>
+<g class="line" style="animation-delay:1.55s">
+<text x="34" y="505" class="k">$ stack</text>
+<text x="34" y="540" class="v">Git · GitHub · VS Code</text>
+<text x="34" y="568" class="muted">Tools for building, testing and collaboration</text>
+</g>
+<g class="line" style="animation-delay:2s">
+<text x="34" y="640" class="k">$ highlights</text>
+<text x="34" y="675" class="v">QuizHub · Wedding Invitation Website</text>
+<text x="34" y="703" class="v">ScientificsLab · Living ASCII Portrait</text>
+</g>
+<g class="line" style="animation-delay:2.45s">
+<text x="34" y="765" class="muted">Status: learning, building, improving_</text>
+</g>
 </svg>
